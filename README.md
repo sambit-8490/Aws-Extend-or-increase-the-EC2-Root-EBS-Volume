@@ -1,5 +1,11 @@
 # Aws-Extend-or-increase-the-EC2-Root-EBS-Volume
 
+## Architecture / Process Diagram
+
+![AWS EC2 Root EBS Volume Expansion](./images/ec2-ebs-expansion.png)
+
+
+
 # Extend the EC2 Root EBS Volume (No Reboot)
 
 Volume: `vol-0a488a62ce66d4e62` (us-east-1), resized from 30 GiB to 50 GiB.
